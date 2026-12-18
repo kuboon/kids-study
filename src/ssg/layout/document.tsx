@@ -18,7 +18,10 @@ export function Document(handle: Handle<{ children?: RemixNode }>) {
     <html lang="ja">
       <head>
         <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+          name="viewport"
+          content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content"
+        />
         <title>Kids Study</title>
         <link rel="icon" href="data:image/png;base64,iVBORw0KGgo=" />
         <link rel="stylesheet" href="./style.css" />
